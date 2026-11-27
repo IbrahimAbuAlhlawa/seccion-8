@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F7F8;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #12546C;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #183B42;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.intro h1 {
+    color: #183B42;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.intro p {
+    color: #64748B;
+    font-size: 16px;
+}
+
+.meetings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 12px;
+    flex: 1 1 140px;
+    text-align: right;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #E0F2F1;
+    color: #12546C;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card h2 {
+    color: #183B42;
+    margin: 8px 0;
+    font-size: 22px;
+}
+
+.card p {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background-color: #12546C;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .intro h1 {
+        font-size: 24px;
+    }
+
+    .meetings {
+        flex-direction: column;
+    }
+}
